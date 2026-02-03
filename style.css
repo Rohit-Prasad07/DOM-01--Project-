@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+   
+}
+
+button{
+    height: 50px;
+    width: 150px;
+    background-color: yellow;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+    position: relative;
+    z-index: 1;
+}
+
+button:active{
+    scale: 0.95;
+}
